@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "c98ea597-8908-4b25-8e36-cb98940c159b"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/c98ea597-8908-4b25-8e36-cb98940c159b"
+    },
+    "android": {
+      "package": "com.balrajukonne.smartbillsplitter"
+    },
+    "ios": {}
+  }
+}
